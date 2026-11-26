@@ -16,6 +16,6 @@ Reconciles client trade allocations against broker executions, as of any moment 
 Turns an allocation into return, volatility, VaR and expected shortfall, with correlation between assets. One HTML file, works offline.
 
 **[CUHK MSc Finance GPA Calculator](https://github.com/souvik-guha/CUHKMfinGPA)** · [live](https://souvik-guha.github.io/CUHKMfinGPA/)  
-Course scores, the final-exam mark you need, and unit-weighted GPA. Every figure is checked against an exact reference.
+Course scores, the final-exam mark you need, and unit-weighted GPA. Based on Cut-offs from class.
 
 <sub>[LinkedIn](https://www.linkedin.com/in/souvik-guha/) · Hong Kong</sub>
